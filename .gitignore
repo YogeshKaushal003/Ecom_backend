@@ -30,3 +30,6 @@ media/
 Thumbs.db
 
 accounts/migrations/*
+products/migrations/*
+cart/migrations/*
+orders/migrations/*
